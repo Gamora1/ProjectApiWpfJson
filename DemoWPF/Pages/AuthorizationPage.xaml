@@ -1,0 +1,66 @@
+﻿<Page x:Class="DemoWPF.Pages.AuthorizationPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:DemoWPF.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="650" d:DesignWidth="700"
+      Title="Вход в систему">
+
+    <Grid MaxWidth="600" MaxHeight="550">
+        <!--Фигура-->
+        <Rectangle Width="600" Height="550" VerticalAlignment="Center" HorizontalAlignment="Center" RadiusX="60" RadiusY="60">
+            <Rectangle.Fill>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="#8042A68A" Offset="0.518"/>
+                    <GradientStop Color="#800F271C" Offset="0.994"/>
+                    <GradientStop Color="#80164F3A" Offset="0.88"/>
+                    <GradientStop Color="#80102E21" Offset="0"/>
+                    <GradientStop Color="#80154D38" Offset="0.184"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+            <Rectangle.Effect>
+                <DropShadowEffect BlurRadius="50" Opacity="15" Direction="360"></DropShadowEffect>
+            </Rectangle.Effect>
+        </Rectangle>
+        <!--Ссылка на другое окно-->
+        <TextBlock VerticalAlignment="Top" HorizontalAlignment="Center" FontSize="20" Margin="0,499,0,0">
+            <Hyperlink x:Name="hlRegistration" Click="hlRegistration_Click" TextDecorations="None" Foreground="#FFB5AEAE">
+                <Run Text="Нет аккаунта? Зарегистрироваться"/>
+            </Hyperlink>
+        </TextBlock>
+        <!--Заголовок-->
+        <Label Content="Вход" HorizontalAlignment="Center" Margin="0,47,0,0" VerticalAlignment="Top" Foreground="White" 
+            FontSize="66" FontWeight="Medium" FontFamily="Bahnschrift Light"/>
+        <!--Текст и поле ввода для логина-->
+        <Label Content="Логин" HorizontalAlignment="Left" Margin="101,167,0,0" VerticalAlignment="Top" Foreground="White" FontSize="18" FontFamily="Bahnschrift Light"/>
+        <TextBox x:Name="tbxLogin" Style="{StaticResource tb_style}" HorizontalAlignment="Center" Margin="0,204,0,0"
+            Padding="2, 10, 0, 0" TextWrapping="NoWrap" Text="" VerticalAlignment="Top" Width="400" Background="{x:Null}" Foreground="White"
+            BorderBrush="White" FontSize="22" Height="46" SelectionBrush="#FFA5A5A5" FontFamily="Bahnschrift Light"/>
+        <!--Текст и поле ввода для пароля-->
+        <Label Content="Пароль" HorizontalAlignment="Left" Margin="100,275,0,0" VerticalAlignment="Top" Foreground="White" FontSize="18" FontFamily="Bahnschrift Light"/>
+        <PasswordBox x:Name="pbPassword" Style="{StaticResource pb_style}" MaxLength="30" HorizontalAlignment="Center" Margin="0,312,0,0" VerticalAlignment="Top"
+            Width="398" Height="46" BorderBrush="White"
+            Background="Transparent" FontSize="22" Padding="2,8,0,0" Foreground="White" SelectionBrush="#FFA5A5A5" BorderThickness="0" FontFamily="Bahnschrift Light"/>
+        <!--Кнопка Войти-->
+        <Button Content="Войти" x:Name="btnAuthorization" Style="{StaticResource btn_style}" Width="190" Height="50" 
+            HorizontalAlignment="Left" Margin="98,423,0,0" Cursor="Hand"
+            VerticalAlignment="Top" BorderBrush="White" Background="#DAFFFFFF" FontSize="24"
+            FontWeight="Medium" FontFamily="Bahnschrift Light" Click="btnAuthorization_Click" Foreground="Black"/>
+        <!--Чекбокс Показать пароль-->
+        <CheckBox x:Name="cbxShowPassword" Content="Показать пароль" HorizontalAlignment="Left" Margin="356,381,0,0" VerticalAlignment="Top"
+            Foreground="White" FontFamily="Bahnschrift Light" Checked="cbxShowPassword_Checked" Unchecked="cbxShowPassword_Unchecked" FontSize="16" Width="144" BorderBrush="White"/>
+        <!--Поле для отображения пароля-->
+        <TextBox Style="{StaticResource tb_style}" Padding="0,4,3,3"
+            BorderBrush="White" 
+            HorizontalAlignment="Left" MaxLength="25" x:Name="tbxShowPassword" BorderThickness="2,2,2,2" Height="46"
+            TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="398" FontSize="22" Margin="101,312,0,0" Visibility="Hidden"
+            SelectionBrush="#FFA5A5A5" Foreground="White" Background="{x:Null}"/>
+        <!--Кнопка Гость-->
+        <Button Content="Гость" x:Name="btnGuest" Style="{StaticResource btn_style}"  Width="190" Height="50" 
+             HorizontalAlignment="Left" Margin="310,423,0,0" Cursor="Hand"
+             VerticalAlignment="Top" BorderBrush="White" Background="#DAFFFFFF" FontSize="24"
+             FontWeight="Medium" FontFamily="Bahnschrift Light" Click="btnGuest_Click"  Foreground="Black"/>
+    </Grid>
+</Page>

@@ -1,0 +1,12 @@
+[
+  {
+    "Id": 1,
+    "Surname": "Шарипова",
+    "Name": "Диана",
+    "Patronymic": "Айдаровна",
+    "ImageUser": "user.png",
+    "Login": "Gam0ra",
+    "Password": "GPassw0rd123**",
+    "Status": "Delete"
+  }
+]

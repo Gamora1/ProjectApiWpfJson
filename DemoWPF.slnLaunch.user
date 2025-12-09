@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "DemoAPI\\DemoAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DemoWPF\\DemoWPF.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

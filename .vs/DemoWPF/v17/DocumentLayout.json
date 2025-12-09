@@ -1,0 +1,441 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demoapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|solutionrelative:demoapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\pages\\authorizationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\pages\\authorizationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demoapi\\data\\user.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|solutionrelative:demoapi\\data\\user.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demoapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|solutionrelative:demoapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\pages\\productpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\pages\\productpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\pages\\authorizationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\pages\\authorizationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\pages\\registrationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\pages\\registrationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\pages\\productpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\pages\\productpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demoapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|solutionrelative:demoapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demoapi\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|solutionrelative:demoapi\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demoapi\\model\\jsoncl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344CC53D-F8DF-4056-BF2E-A503069BAAB0}|DemoAPI\\DemoAPI.csproj|solutionrelative:demoapi\\model\\jsoncl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\model\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\model\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\pages\\registrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\pages\\registrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\usercontrolselements\\cardcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\usercontrolselements\\cardcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\usercontrolselements\\cardcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\usercontrolselements\\cardcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\startupwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\startupwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|c:\\users\\ws\\desktop\\api_json_projects\\demowpf\\demowpf\\startupwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E7A5CA4-26B1-4C39-86CB-A001D1BA02F6}|DemoWPF\\DemoWPF.csproj|solutionrelative:demowpf\\startupwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 1638,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a9b7e51-aa16-11d0-a8c5-00a0c921a4d2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "DemoAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\appsettings.json",
+              "RelativeToolTip": "DemoAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T13:26:45.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DemoAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DemoAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAjwDUAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:20:05.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\Pages\\ProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "DemoWPF\\Pages\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAjwDQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:15:16.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.json",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Data\\User.json",
+              "RelativeDocumentMoniker": "DemoAPI\\Data\\User.json",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Data\\User.json",
+              "RelativeToolTip": "DemoAPI\\Data\\User.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T12:20:03.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "DemoWPF\\Pages\\ProfilePage.xaml",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\ProfilePage.xaml",
+              "RelativeToolTip": "DemoWPF\\Pages\\ProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T12:14:46.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthorizationPage.xaml",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\AuthorizationPage.xaml",
+              "RelativeDocumentMoniker": "DemoWPF\\Pages\\AuthorizationPage.xaml",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\AuthorizationPage.xaml",
+              "RelativeToolTip": "DemoWPF\\Pages\\AuthorizationPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T12:18:12.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthorizationPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\AuthorizationPage.xaml.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\Pages\\AuthorizationPage.xaml.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\AuthorizationPage.xaml.cs",
+              "RelativeToolTip": "DemoWPF\\Pages\\AuthorizationPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:18:01.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductPage.xaml",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\ProductPage.xaml",
+              "RelativeDocumentMoniker": "DemoWPF\\Pages\\ProductPage.xaml",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\ProductPage.xaml",
+              "RelativeToolTip": "DemoWPF\\Pages\\ProductPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T12:16:04.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\ProductPage.xaml.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\Pages\\ProductPage.xaml.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\ProductPage.xaml.cs",
+              "RelativeToolTip": "DemoWPF\\Pages\\ProductPage.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:17:09.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegistrationPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\RegistrationPage.xaml.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\Pages\\RegistrationPage.xaml.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\RegistrationPage.xaml.cs",
+              "RelativeToolTip": "DemoWPF\\Pages\\RegistrationPage.xaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAjwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:14:25.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "DemoAPI\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "DemoAPI\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:20:07.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Model\\User.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Model\\User.cs",
+              "RelativeToolTip": "DemoWPF\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:19:08.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Model\\Product.cs",
+              "RelativeToolTip": "DemoWPF\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:19:10.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Model\\Manager.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\Model\\Manager.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Model\\Manager.cs",
+              "RelativeToolTip": "DemoWPF\\Model\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:19:13.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JsonCl.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Model\\JsonCl.cs",
+              "RelativeDocumentMoniker": "DemoAPI\\Model\\JsonCl.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Model\\JsonCl.cs",
+              "RelativeToolTip": "DemoAPI\\Model\\JsonCl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:19:48.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "DemoAPI\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoAPI\\Model\\Product.cs",
+              "RelativeToolTip": "DemoAPI\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:19:58.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegistrationPage.xaml",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\RegistrationPage.xaml",
+              "RelativeDocumentMoniker": "DemoWPF\\Pages\\RegistrationPage.xaml",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\Pages\\RegistrationPage.xaml",
+              "RelativeToolTip": "DemoWPF\\Pages\\RegistrationPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T12:13:22.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CardControl.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\UserControlsElements\\CardControl.xaml.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\UserControlsElements\\CardControl.xaml.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\UserControlsElements\\CardControl.xaml.cs",
+              "RelativeToolTip": "DemoWPF\\UserControlsElements\\CardControl.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:13:10.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CardControl.xaml",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\UserControlsElements\\CardControl.xaml",
+              "RelativeDocumentMoniker": "DemoWPF\\UserControlsElements\\CardControl.xaml",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\UserControlsElements\\CardControl.xaml",
+              "RelativeToolTip": "DemoWPF\\UserControlsElements\\CardControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T12:11:13.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\App.xaml",
+              "RelativeDocumentMoniker": "DemoWPF\\App.xaml",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\App.xaml",
+              "RelativeToolTip": "DemoWPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T12:11:00.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StartUpWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\StartUpWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DemoWPF\\StartUpWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\StartUpWindow.xaml.cs",
+              "RelativeToolTip": "DemoWPF\\StartUpWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:10:41.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StartUpWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\StartUpWindow.xaml",
+              "RelativeDocumentMoniker": "DemoWPF\\StartUpWindow.xaml",
+              "ToolTip": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\StartUpWindow.xaml",
+              "RelativeToolTip": "DemoWPF\\StartUpWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T12:09:51Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 156,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

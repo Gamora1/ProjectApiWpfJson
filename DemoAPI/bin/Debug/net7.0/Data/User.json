@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Surname": "string",
+    "Name": "string",
+    "Patronymic": "string",
+    "Login": "string",
+    "Password": "string"
+  },
+  {
+    "Id": 2,
+    "Surname": "Шарипова",
+    "Name": "Диана",
+    "Patronymic": "Айдаровна",
+    "Login": "gamora",
+    "Password": "123"
+  },
+  {
+    "Id": 3,
+    "Surname": "",
+    "Name": "",
+    "Patronymic": "",
+    "Login": "",
+    "Password": ""
+  }
+]

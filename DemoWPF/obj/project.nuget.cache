@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "OWi1jWSQZlc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\WS\\Desktop\\API_JSON_PROJECTS\\DemoWPF\\DemoWPF\\DemoWPF.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\WS\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512",
+    "C:\\Users\\WS\\.nuget\\packages\\wpfanimatedgif\\2.0.2\\wpfanimatedgif.2.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

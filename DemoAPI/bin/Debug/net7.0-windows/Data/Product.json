@@ -1,0 +1,86 @@
+[
+  {
+    "IDProduct": 1,
+    "NameProduct": "Моментальная фотокамера Fujifilm Instax Mini Evo Black",
+    "ImageProduct": "/Resources/productsRes/nike1.jpg",
+    "DescriptionProduct": "Cтильное и компактное устройство, которое позволяет вам мгновенно получить фотографии высокого качества. С черным цветом корпуса, эта фотокамера выглядит элегантно и современно. ",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 2,
+    "NameProduct": "Alive Audio GLAM milk проигрыватель винила",
+    "ImageProduct": "/Resources/productsRes/nike2.jpg",
+    "DescriptionProduct": "Виниловый проигрыватель Alive Audio GLAM Milk c Bluetooth",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 3,
+    "NameProduct": "Строительный блок автомобиля TOYOTA SUPRA Moc",
+    "ImageProduct": "/Resources/productsRes/nike3.jpg",
+    "DescriptionProduct": "Ручное измерение, возможна погрешность в 1-2 см, в зависимости от фактического продукта, пожалуйста, будьте осторожны, если вы не возражаете.",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 4,
+    "NameProduct": "Моментальная фотокамера Fujifilm Instax Mini Evo Black",
+    "ImageProduct": "/Resources/productsRes/nike1.jpg",
+    "DescriptionProduct": "Cтильное и компактное устройство, которое позволяет вам мгновенно получить фотографии высокого качества. С черным цветом корпуса, эта фотокамера выглядит элегантно и современно. ",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 5,
+    "NameProduct": "Alive Audio GLAM milk проигрыватель винила",
+    "ImageProduct": "",
+    "DescriptionProduct": "Виниловый проигрыватель Alive Audio GLAM Milk c Bluetooth",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 6,
+    "NameProduct": "Строительный блок автомобиля TOYOTA SUPRA Moc",
+    "ImageProduct": "/Resources/productsRes/nike3.jpg",
+    "DescriptionProduct": "Ручное измерение, возможна погрешность в 1-2 см, в зависимости от фактического продукта, пожалуйста, будьте осторожны, если вы не возражаете.",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 7,
+    "NameProduct": "Моментальная фотокамера Fujifilm Instax Mini Evo Black",
+    "ImageProduct": "/Resources/productsRes/nike1.jpg",
+    "DescriptionProduct": "Cтильное и компактное устройство, которое позволяет вам мгновенно получить фотографии высокого качества. С черным цветом корпуса, эта фотокамера выглядит элегантно и современно. ",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 8,
+    "NameProduct": "Alive Audio GLAM milk проигрыватель винила",
+    "ImageProduct": "/Resources/productsRes/nike2.jpg",
+    "DescriptionProduct": "Виниловый проигрыватель Alive Audio GLAM Milk c Bluetooth",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 9,
+    "NameProduct": "Строительный блок автомобиля TOYOTA SUPRA Moc",
+    "ImageProduct": "/Resources/productsRes/nike3.jpg",
+    "DescriptionProduct": "Ручное измерение, возможна погрешность в 1-2 см, в зависимости от фактического продукта, пожалуйста, будьте осторожны, если вы не возражаете.",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 10,
+    "NameProduct": "Моментальная фотокамера Fujifilm Instax Mini Evo Black",
+    "ImageProduct": "/Resources/productsRes/nike1.jpg",
+    "DescriptionProduct": "Cтильное и компактное устройство, которое позволяет вам мгновенно получить фотографии высокого качества. С черным цветом корпуса, эта фотокамера выглядит элегантно и современно. ",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 11,
+    "NameProduct": "Alive Audio GLAM milk проигрыватель винила",
+    "ImageProduct": "/Resources/productsRes/nike2.jpg",
+    "DescriptionProduct": "Виниловый проигрыватель Alive Audio GLAM Milk c Bluetooth",
+    "CostProduct": 2500
+  },
+  {
+    "IDProduct": 12,
+    "NameProduct": "Строительный блок автомобиля TOYOTA SUPRA Moc",
+    "ImageProduct": "/Resources/productsRes/nike3.jpg",
+    "DescriptionProduct": "Ручное измерение, возможна погрешность в 1-2 см, в зависимости от фактического продукта, пожалуйста, будьте осторожны, если вы не возражаете.",
+    "CostProduct": 2500
+  }
+]
